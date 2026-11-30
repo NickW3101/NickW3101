@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Nick Windham, MBA - Enterprise AI Adoption, Field Enablement and Revenue Operations">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B192C"/>
+      <stop offset="55%" stop-color="#132A46"/>
+      <stop offset="100%" stop-color="#1B3B5F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+  <rect x="0" y="0" width="8" height="300" rx="4" fill="url(#gold)"/>
+
+  <!-- Field-Proven Track Record Card -->
+  <g transform="translate(830, 62)" opacity="0.92">
+    <rect x="0" y="0" width="320" height="176" rx="12" fill="#0F233C" stroke="#2B4C73" stroke-width="1.5"/>
+    <text x="22" y="34" fill="#F59E0B" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">FIELD-PROVEN TRACK RECORD</text>
+
+    <line x1="22" y1="48" x2="298" y2="48" stroke="#234164" stroke-width="1"/>
+
+    <text x="22" y="84" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700">6 Years</text>
+    <text x="142" y="84" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">LLMs &amp; GenAI (since late 2020)</text>
+
+    <text x="22" y="122" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700">208 Loans</text>
+    <text x="142" y="122" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">$65M+ in 2023 · 94% CSAT</text>
+
+    <text x="22" y="160" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="22" font-weight="700">96 Sales</text>
+    <text x="142" y="160" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">$26M Peak Year · 8x Top 10</text>
+  </g>
+
+  <!-- Main Executive Identity -->
+  <text x="52" y="64" fill="#F59E0B" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">DALLAS-FORT WORTH, TX  ·  ENTERPRISE AI ADOPTION &amp; FIELD ENABLEMENT</text>
+  <text x="52" y="118" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="800">Nick Windham, MBA</text>
+  <text x="52" y="158" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="500">Practical AI &amp; Low-Code Automation  ·  Revenue Operations  ·  Field Enablement</text>
+
+  <text x="52" y="202" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15">Turning modern AI, data, and workflow tools into safe, repeatable habits that busy field</text>
+  <text x="52" y="224" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15">salespeople, loan officers, and division operators actually use every day.</text>
+
+  <!-- Credential Pills -->
+  <g transform="translate(52, 246)">
+    <rect x="0" y="0" width="310" height="28" rx="6" fill="#173456" stroke="#315A8A" stroke-width="1"/>
+    <text x="14" y="18" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">Oracle Agentic AI Foundations Associate</text>
+
+    <rect x="324" y="0" width="220" height="28" rx="6" fill="#173456" stroke="#315A8A" stroke-width="1"/>
+    <text x="338" y="18" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">4x Microsoft Applied Skills</text>
+
+    <rect x="558" y="0" width="304" height="28" rx="6" fill="#173456" stroke="#315A8A" stroke-width="1"/>
+    <text x="572" y="18" fill="#F8FAFC" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600">UT Arlington MBA · BBA Summa Cum Laude</text>
+  </g>
+</svg>
