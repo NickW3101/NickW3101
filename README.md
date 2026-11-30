@@ -32,7 +32,7 @@ Across **1,000+ closings over 17 years across mortgage lending, real estate, new
 | **[realtor-outreach-engine](https://github.com/NickW3101/realtor-outreach-engine)** | Ranked call sheets from MLS closings. 35 tests. Synthetic agents only. | **[Live demo](https://nickw3101.github.io/realtor-outreach-engine/)** |
 | **[regulation-z-trid-reference-card](https://github.com/NickW3101/regulation-z-trid-reference-card)** | One-page Regulation Z / TRID card for new loan officers. | [Repo](https://github.com/NickW3101/regulation-z-trid-reference-card) |
 
-On the two flagships, I wrote the rules, specs, and acceptance tests, and used Claude Code to implement them. That is why my tools list says Python (introductory).
+On both flagships, I wrote the rules, specs, and acceptance tests, and directed Claude Code to implement them.
 
 The [solar case study](https://github.com/NickW3101/residential-hybrid-solar-case-study) stays public: a personal 17.6 kW DC system and 14 kWh battery, from the supplier's one-line diagram.
 
@@ -41,8 +41,8 @@ The [solar case study](https://github.com/NickW3101/residential-hybrid-solar-cas
 The long job history is on [LinkedIn](https://www.linkedin.com/in/nickwindham).
 
 * **D.R. Horton, Community Sales Manager (Go-To Trainer), and DHI Mortgage:** 94% CSAT at both. 400+ of 500+ career sales with Realtor partners. Mentored 8 hires. **Microsoft Dynamics** reports (inventory detail the weekly reports lacked) were separate from an Excel macro on **DHI Sales** hot sheets; 6 salespeople adopted it. 208 mortgages ($65M+) in 2023.
-* **Westfield Homes / Bridge Tower Properties (Division Sales Manager, Mar 2026 – Aug 2026):** Led the building of the DFW sales division from zero (0 closings) for the 31-home Meraki release in Forney ISD. Prospect pipeline grew to 450+ within 2 months.
-* **Rosewood at Beltmill:** Ranked 191 buyer's agents by closings on comparable homes and built tiered call lists, talk tracks, and texts.
+* **Westfield Homes / Bridge Tower Properties (Division Sales Manager, Mar 2026 – Aug 2026):** Led the building of the DFW sales division from zero for the 31-home Meraki release in Forney ISD. Prospect pipeline grew to 450+ within 2 months.
+* **A DFW new-home community:** Ranked 191 buyer's agents by closings on comparable homes and built tiered call lists, talk tracks, and texts.
 
 ## Tools
 
