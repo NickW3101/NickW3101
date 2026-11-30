@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 230" width="100%" height="230" role="img" aria-label="Practical Enterprise AI Adoption Operating Model">
-  <rect width="1100" height="230" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
-  <text x="32" y="36" fill="#0F172A" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="800" letter-spacing="0.6">PRACTICAL ENTERPRISE AI ADOPTION MODEL: BUILT FOR DISTRIBUTED FIELD DIVISIONS</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 290" width="100%" height="290" role="img" aria-label="Practical Enterprise AI Adoption Flywheel: triage, guardrails, enablement, measured habits, and measurement feeding the next triage">
+  <rect width="1100" height="290" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="36" fill="#0F172A" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="800" letter-spacing="0.6">PRACTICAL ENTERPRISE AI ADOPTION FLYWHEEL: BUILT FOR DISTRIBUTED FIELD DIVISIONS</text>
 
   <!-- Step 1 -->
   <g transform="translate(24, 58)">
     <rect width="238" height="144" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
     <rect width="238" height="6" rx="3" fill="#0B192C"/>
     <text x="16" y="30" fill="#0B192C" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="800">1. FIELD WORKFLOW TRIAGE</text>
-    <text x="16" y="54" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Shadow real division bottlenecks</text>
-    <text x="16" y="74" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Score time saved vs. compliance risk</text>
-    <text x="16" y="94" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Pick IT-approved tool (Copilot,</text>
-    <text x="16" y="112" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Power Automate, or Excel macro)</text>
+    <text x="16" y="54" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Shadow real division bottlenecks</text>
+    <text x="16" y="74" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Score time saved vs. compliance risk</text>
+    <text x="16" y="94" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Pick IT-approved tool (Copilot,</text>
+    <text x="16" y="112" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Power Automate, or Excel macro)</text>
   </g>
 
   <!-- Arrow 1 -->
@@ -22,10 +22,10 @@
     <rect width="238" height="144" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
     <rect width="238" height="6" rx="3" fill="#1D4ED8"/>
     <text x="16" y="30" fill="#1E3A8A" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="800">2. GOVERNED GUARDRAILS</text>
-    <text x="16" y="54" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Plain-language PII &amp; NPI rules</text>
-    <text x="16" y="74" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Single-Source-of-Truth fact checks</text>
-    <text x="16" y="94" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Human-in-the-loop approval gates</text>
-    <text x="16" y="112" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">before external sends or filings</text>
+    <text x="16" y="54" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Plain-language PII &amp; NPI rules</text>
+    <text x="16" y="74" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Single-Source-of-Truth fact checks</text>
+    <text x="16" y="94" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Human-in-the-loop approval gates</text>
+    <text x="16" y="112" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">before external sends or filings</text>
   </g>
 
   <!-- Arrow 2 -->
@@ -37,10 +37,10 @@
     <rect width="238" height="144" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
     <rect width="238" height="6" rx="3" fill="#D97706"/>
     <text x="16" y="30" fill="#92400E" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="800">3. ROLE-BASED ENABLEMENT</text>
-    <text x="16" y="54" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Short practice in the model home</text>
-    <text x="16" y="74" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Peer champions with field credibility</text>
-    <text x="16" y="94" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Reusable prompt &amp; job-aid libraries</text>
-    <text x="16" y="112" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">paired with daily field shadowing</text>
+    <text x="16" y="54" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Short practice in the model home</text>
+    <text x="16" y="74" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Peer champions with field credibility</text>
+    <text x="16" y="94" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Reusable prompt &amp; job-aid libraries</text>
+    <text x="16" y="112" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">paired with daily field shadowing</text>
   </g>
 
   <!-- Arrow 3 -->
@@ -53,8 +53,14 @@
     <rect width="242" height="6" rx="3" fill="#059669"/>
     <text x="14" y="30" fill="#065F46" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="800">4. MEASURED HABITS</text>
     <text x="14" y="54" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Check whether the habit is still in use</text>
-    <text x="14" y="74" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Proficiency &amp; hours-saved ROI</text>
-    <text x="14" y="94" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">Sentiment &amp; barrier removal</text>
-    <text x="14" y="112" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12">fed back to Product &amp; IT teams</text>
+    <text x="14" y="74" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Proficiency &amp; hours-saved ROI</text>
+    <text x="14" y="94" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Sentiment &amp; barrier removal</text>
+    <text x="14" y="112" fill="#334155" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">fed back to Product &amp; IT teams</text>
   </g>
+
+  <!-- Loop back: measurement feeds the next triage -->
+  <path d="M 955 206 L 955 238 Q 955 252 941 252 L 157 252 Q 143 252 143 238 L 143 216" fill="none" stroke="#D97706" stroke-width="2.5"/>
+  <polygon points="138,216 143,206 148,216" fill="#D97706"/>
+  <rect x="352" y="241" width="396" height="22" rx="11" fill="#F8FAFC"/>
+  <text x="550" y="256" text-anchor="middle" fill="#92400E" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700">Usage and ROI data pick the next workflow to triage</text>
 </svg>
