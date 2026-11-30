@@ -32,7 +32,7 @@ Across **1,000+ closings over 17 years across mortgage lending, real estate, new
 | **[realtor-outreach-engine](https://github.com/NickW3101/realtor-outreach-engine)** | Ranked call sheets from MLS closings. 35 tests. Synthetic agents only. | **[Live demo](https://nickw3101.github.io/realtor-outreach-engine/)** |
 | **[regulation-z-trid-reference-card](https://github.com/NickW3101/regulation-z-trid-reference-card)** | One-page Regulation Z / TRID card for new loan officers. | [Repo](https://github.com/NickW3101/regulation-z-trid-reference-card) |
 
-On the two flagships, Nick wrote the rules, specs, and acceptance tests, and used Claude Code to implement them. Python (introductory) names that writing.
+On the two flagships, I wrote the rules, specs, and acceptance tests, and used Claude Code to implement them. That is why my tools list says Python (introductory).
 
 The [solar case study](https://github.com/NickW3101/residential-hybrid-solar-case-study) stays public: a personal 17.6 kW DC system and 14 kWh battery, from the supplier's one-line diagram.
 
