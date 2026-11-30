@@ -10,7 +10,7 @@
 
 ## Operator first. Practical AI and automation that field teams adopt.
 
-Across **1,000+ closings over 17 years across mortgage lending, real estate, new-home sales, and institutional acquisitions**, four rules decide whether a field tool sticks:
+Across **1,000+ closings over 17 years from mortgage lending, real estate, new-home sales, and institutional acquisitions**, four rules decide whether a field tool sticks:
 
 1. **The 60-Second Model-Home Rule:** If a workflow takes extra logins or more than 60 seconds between buyer tours, busy producers drop it.
 2. **Exact-Number and Compliance Confidence:** Field teams trust tools when data-handling rules are clear and every number traces to a single source of truth.
