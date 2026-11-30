@@ -10,7 +10,7 @@
 
 ## Operator first. Practical AI and automation that field teams adopt.
 
-Across **1,000+ closings over 17 years from mortgage lending, real estate, new-home sales, and institutional acquisitions**, four rules decide whether a field tool sticks:
+From **1,000+ closings over 17 years across mortgage lending, real estate, new-home sales, and institutional acquisitions**, four rules decide whether a field tool sticks:
 
 1. **The 60-Second Model-Home Rule:** If a workflow takes extra logins or more than 60 seconds between buyer tours, busy producers drop it.
 2. **Exact-Number and Compliance Confidence:** Field teams trust tools when data-handling rules are clear and every number traces to a single source of truth.
@@ -40,7 +40,7 @@ The [solar case study](https://github.com/NickW3101/residential-hybrid-solar-cas
 
 The long job history is on [LinkedIn](https://www.linkedin.com/in/nickwindham).
 
-* **D.R. Horton, Community Sales Manager (Go-To Trainer), and DHI Mortgage:** 94% CSAT at both. 400+ of 500+ career sales with Realtor partners. Mentored 8 hires. **Microsoft Dynamics** reports (inventory detail the weekly reports lacked) were separate from an Excel macro on **DHI Sales** hot sheets; 6 salespeople adopted it. 208 mortgages ($65M+) in 2023.
+* **D.R. Horton, Community Sales Manager (Go-To Trainer), and DHI Mortgage:** 94% CSAT at both. 400+ of 500+ career sales with Realtor partners. Mentored 8 hires. Built custom **Microsoft Dynamics** inventory reports, and separately wrote an Excel macro for weekly **DHI Sales** hot sheets (adopted by 6 salespeople). 208 mortgages ($65M+) in 2023.
 * **Westfield Homes / Bridge Tower Properties (Division Sales Manager, Mar 2026 – Aug 2026):** Led the building of the DFW sales division from zero for the 31-home Meraki release in Forney ISD. Prospect pipeline grew to 450+ within 2 months.
 * **A DFW new-home community:** Ranked 191 buyer's agents by closings on comparable homes and built tiered call lists, talk tracks, and texts.
 
