@@ -22,7 +22,7 @@ Across **1,000+ closings over 17 years across mortgage lending, real estate, new
 **AI & Agentic Practice:** 6 years using large language models (LLMs) and generative AI since late 2020; avid user of agentic AI for workflow automation. Strong user of chat tools; intermediate with **Claude Code**, **Cursor**, and **Codex**; also works in **Antigravity** and **VS Code**.
 
 <p align="center">
-  <img src="./assets/adoption-flywheel.svg" alt="Practical Enterprise AI Adoption Model" width="100%" />
+  <img src="./assets/adoption-flywheel.svg" alt="Practical Enterprise AI Adoption Flywheel" width="100%" />
 </p>
 
 ---
