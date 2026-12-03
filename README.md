@@ -48,4 +48,4 @@ Claude Code, Cursor, Copilot, Power Automate, Power Apps, Excel VBA, JavaScript,
 
 ## Credentials
 
-Oracle Agentic AI Foundations Associate; four Microsoft Applied Skills; HubSpot Revenue Operations and Sales Management; CFA Level I, first attempt; UT Arlington MBA (Accelerated Dual Degree Program) and BBA in Marketing, summa cum laude.
+Oracle Agentic AI Foundations Associate; four Microsoft Applied Skills; HubSpot Revenue Operations and Sales Management; Python Programming; AWS SimuLearn Badge: AI Practitioner; CFA Level I, first attempt; UT Arlington MBA (Accelerated Dual Degree Program) and BBA in Marketing, summa cum laude.
