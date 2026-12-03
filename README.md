@@ -46,7 +46,7 @@ The long job history is on [LinkedIn](https://www.linkedin.com/in/nickwindham).
 
 ## Tools
 
-Claude Code, Cursor, Copilot, Power Automate, Power Apps, Excel VBA, JavaScript (basic), Python (introductory), HubSpot, Dynamics, DHI Sales, Encompass.
+Claude Code, Cursor, Copilot, Power Automate, Power Apps, Excel VBA, JavaScript, Python, HubSpot, Dynamics, DHI Sales, Encompass.
 
 ## Credentials
 
