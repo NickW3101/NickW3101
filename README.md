@@ -34,8 +34,6 @@ From **1,000+ closings over 17 years across mortgage lending, real estate, new-h
 
 On both flagships, I wrote the rules, specs, and acceptance tests, and directed Claude Code to implement them.
 
-The [solar case study](https://github.com/NickW3101/residential-hybrid-solar-case-study) stays public: a personal 17.6 kW DC system and 14 kWh battery, from the supplier's one-line diagram.
-
 ## Field record
 
 The long job history is on [LinkedIn](https://www.linkedin.com/in/nickwindham).
