@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-banner.svg" alt="Nick Windham, MBA - Enterprise AI Adoption, Field Enablement and Revenue Operations" width="100%" />
+  <img src="./assets/header-banner.svg" alt="Nick Windham, MBA - Practical AI Adoption, Field Enablement and Revenue Operations" width="100%" />
 </p>
 
 <p align="center">
