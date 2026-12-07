@@ -32,7 +32,7 @@ From **1,000+ closings over 17 years across mortgage lending, real estate, new-h
 | **[realtor-outreach-engine](https://github.com/NickW3101/realtor-outreach-engine)** | Ranked call sheets from MLS closings. 35 tests. Synthetic agents only. | **[Live demo](https://nickw3101.github.io/realtor-outreach-engine/)** |
 | **[regulation-z-trid-reference-card](https://github.com/NickW3101/regulation-z-trid-reference-card)** | One-page Regulation Z / TRID card for new loan officers. | [Repo](https://github.com/NickW3101/regulation-z-trid-reference-card) |
 
-On both flagships, I wrote the rules, specs, and acceptance tests, and directed Claude Code to implement them.
+I designed the rules, specs, and acceptance tests for both flagships and directed Claude Code to build them, which is the same AI-assisted delivery model I help field teams adopt.
 
 ## Field record
 
