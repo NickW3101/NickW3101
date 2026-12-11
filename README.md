@@ -10,7 +10,7 @@
 
 ## AI and automation for field teams
 
-**1,000+ closings over 17 years** across mortgage lending, real estate, new-home sales, and institutional acquisitions. My background includes division sales management, mortgage lending, and new-home sales.
+**1,000+ transactions over 17 years** across mortgage lending, real estate, new-home sales, and institutional acquisitions. My background includes division sales management, mortgage lending, and new-home sales.
 
 I now work independently on AI implementation and sales enablement. I build workflows field teams use. Four rules from that work in the field decide whether a tool sticks.
 
@@ -19,7 +19,7 @@ I now work independently on AI implementation and sales enablement. I build work
 3. **Have a peer show the team.** Salespeople pick up habits when a peer they trust shows them how a macro, report, or workflow saves clicks. Use that example in place of a long webinar.
 4. **Give the team one list to work from.** Combine messy CRM, lending, and inventory exports into one view that shows what to do next and gives the team one place to work without entering the same information twice. Peers want to use it right away.
 
-**AI experience.** I’ve used large language models (LLMs) and generative AI for 6 years, since late 2020. I use agentic AI regularly to automate workflows.
+**AI experience.** I use large language models (LLMs), generative AI, and agentic AI daily to automate workflows.
 
 <p align="center">
   <img src="./assets/adoption-flywheel.svg" alt="Practical Enterprise AI Adoption Flywheel" width="100%" />
