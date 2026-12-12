@@ -8,16 +8,16 @@
   <img src="https://img.shields.io/badge/Location-Dallas--Fort%20Worth%2C%20TX-D97706?style=for-the-badge" alt="Dallas-Fort Worth, TX" />
 </p>
 
-## AI and automation for field teams
+## I build AI workflows that field teams actually use
 
-**1,000+ transactions over 17 years** across mortgage lending, real estate, new-home sales, and institutional acquisitions. My background includes division sales management, mortgage lending, and new-home sales.
+My record is in selling and lending: **1,000+ transactions over 17 years** across mortgage lending, real estate, new-home sales, and institutional acquisitions, including division sales management. Since September 2026, I consult independently on AI implementation and sales enablement.
 
-I now work independently on AI implementation and sales enablement. I build workflows field teams use. Four rules from that work in the field decide whether a tool sticks.
+Four rules from the field decide whether a tool sticks.
 
-1. **Make it work in 60 seconds in the model home.** If a workflow takes extra logins or more than 60 seconds between buyer tours, busy producers drop it.
-2. **Make every number traceable.** Field teams trust tools when they know the data-handling rules and can trace every number to one source of truth.
-3. **Have a peer show the team.** Salespeople pick up habits when a peer they trust shows them how a macro, report, or workflow saves clicks. Use that example in place of a long webinar.
-4. **Give the team one list to work from.** Combine messy CRM, lending, and inventory exports into one view that shows what to do next and gives the team one place to work without entering the same information twice. Peers want to use it right away.
+1. If a workflow takes extra logins or more than 60 seconds between buyer tours, busy producers drop it.
+2. Field teams trust a tool when they know the data-handling rules and can trace every number to one source of truth.
+3. Salespeople pick up a habit when a peer they trust shows them how it saves clicks, not from a long webinar.
+4. Combine messy CRM, lending, and inventory exports into one list that shows what to do next, so nobody enters the same information twice.
 
 **AI experience.** I use large language models (LLMs), generative AI, and agentic AI daily to automate workflows.
 
@@ -43,9 +43,9 @@ I built a working AI prototype for commercial prospecting at a top-producing new
 
 My full work history is on [LinkedIn](https://www.linkedin.com/in/nickwindham).
 
-* **D.R. Horton, Community Sales Manager (Go-To Trainer):** 94% CSAT. 400+ of 500+ career sales with Realtor partners. Trained and mentored 8 new sales hires. Built custom **Microsoft Dynamics** inventory reports, and separately wrote an Excel macro for weekly **DHI Sales** hot sheets (adopted by 6 salespeople).
+* **D.R. Horton, Community Sales Manager (Go-To Trainer):** 400+ of 500+ career sales with Realtor partners, 94% CSAT. Trained and mentored 8 new sales hires. Built custom **Microsoft Dynamics** inventory reports, and separately wrote an Excel macro for weekly **DHI Sales** hot sheets (adopted by 6 salespeople).
 * **DHI Mortgage, Mortgage Loan Originator:** 94% CSAT. 208 mortgages ($65M+) in 2023, up to 100 loans in process at once.
-* **Westfield Homes / Bridge Tower Properties (Division Sales Manager, Mar 2026 – Aug 2026):** The prospect pipeline reached 450+ within 2 months. I led the work to build the DFW sales division from scratch for the 31-home Meraki release in Forney ISD.
+* **Westfield Homes / Bridge Tower Properties (Division Sales Manager, Mar to Aug 2026):** Built the DFW sales division from scratch for the 31-home Meraki release in Forney ISD. The prospect pipeline reached 450+ within 2 months.
 * **A DFW new-home community:** Ranked 191 buyer's agents by closings on comparable homes and built tiered call lists, talk tracks, and texts.
 
 ## Tools
