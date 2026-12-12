@@ -12,6 +12,10 @@
 
 My record is in selling and lending: **1,000+ transactions over 17 years** across mortgage lending, real estate, new-home sales, and institutional acquisitions, including division sales management. Since September 2026, I consult independently on AI implementation and sales enablement.
 
+| 1,000+ closings over 17 years | 208 mortgages closed in 2023 | 94% customer satisfaction | Broker Open RSVPs, 29 to 62 |
+| :--- | :--- | :--- | :--- |
+| Across mortgage lending, real estate, new-home sales, and institutional acquisitions | $65M+ funded, up to 100 loans in process at once | At D.R. Horton and at DHI Mortgage | In one weekend, through MLS reverse prospecting |
+
 Four rules from the field decide whether a tool sticks.
 
 1. If a workflow takes extra logins or more than 60 seconds between buyer tours, busy producers drop it.
@@ -26,6 +30,8 @@ Four rules from the field decide whether a tool sticks.
 </p>
 
 ## Portfolio
+
+New here? Start with the [browser demo](https://nickw3101.github.io/governed-ai-workflow-hub/) (two minutes, no install), then read [EVIDENCE.md](https://github.com/NickW3101/governed-ai-workflow-hub/blob/main/EVIDENCE.md) in the hub repo for what is real, what is rebuilt, and what is synthetic.
 
 | Project | What it is | Open it |
 | :--- | :--- | :--- |
@@ -48,10 +54,10 @@ My full work history is on [LinkedIn](https://www.linkedin.com/in/nickwindham).
 * **Westfield Homes / Bridge Tower Properties (Division Sales Manager, Mar to Aug 2026):** Built the DFW sales division from scratch for the 31-home Meraki release in Forney ISD. The prospect pipeline reached 450+ within 2 months.
 * **A DFW new-home community:** Ranked 191 buyer's agents by closings on comparable homes and built tiered call lists, talk tracks, and texts.
 
-## Tools
+## Tools and credentials
 
-Claude Code, Cursor, Copilot, Power Automate, Power Apps, Excel VBA, JavaScript (basic), Python (introductory), HubSpot, Dynamics, DHI Sales, Encompass.
+| Tools | Credentials |
+| :--- | :--- |
+| Claude Code, Cursor, Copilot, Power Automate, Power Apps, Excel VBA, JavaScript (basic), Python (introductory), HubSpot, Dynamics, DHI Sales, Encompass | Oracle Agentic AI Foundations Associate; four Microsoft Applied Skills; HubSpot Revenue Operations and Sales Management; Python Programming; AWS SimuLearn Badge: AI Practitioner; CFA Level I, first attempt; UT Arlington MBA (Accelerated Dual Degree Program) and BBA in Marketing, summa cum laude |
 
-## Credentials
-
-Oracle Agentic AI Foundations Associate; four Microsoft Applied Skills; HubSpot Revenue Operations and Sales Management; Python Programming; AWS SimuLearn Badge: AI Practitioner; CFA Level I, first attempt; UT Arlington MBA (Accelerated Dual Degree Program) and BBA in Marketing, summa cum laude.
+Every number on this page traces to one source of truth. Where a demo uses synthetic data, it says so on the page.
