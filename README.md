@@ -29,9 +29,9 @@ Four rules from the field decide whether a tool sticks.
 
 | Project | What it is | Open it |
 | :--- | :--- | :--- |
-| **[governed-ai-workflow-hub](https://github.com/NickW3101/governed-ai-workflow-hub)** | Source-of-truth gate, review board, PII sanitizer, ROI scorer. 56 tests. | **[Live demo](https://nickw3101.github.io/governed-ai-workflow-hub/)** |
+| **[governed-ai-workflow-hub](https://github.com/NickW3101/governed-ai-workflow-hub)** | Source-of-truth gate, review board, PII sanitizer, ROI scorer. 56 tests. | **[Browser demo](https://nickw3101.github.io/governed-ai-workflow-hub/)** |
 | **[field-ai-enablement-kit](https://github.com/NickW3101/field-ai-enablement-kit)** | Data tiers, role prompts, a 45-minute workshop, and an adoption scorecard. | [Repo](https://github.com/NickW3101/field-ai-enablement-kit) |
-| **[realtor-outreach-engine](https://github.com/NickW3101/realtor-outreach-engine)** | Ranked call sheets from MLS closings. 35 tests. Synthetic agents only. | **[Live demo](https://nickw3101.github.io/realtor-outreach-engine/)** |
+| **[realtor-outreach-engine](https://github.com/NickW3101/realtor-outreach-engine)** | Ranked call sheets from MLS closings. 35 tests. Synthetic agents only. | **[Browser demo](https://nickw3101.github.io/realtor-outreach-engine/)** |
 | **[regulation-z-trid-reference-card](https://github.com/NickW3101/regulation-z-trid-reference-card)** | One-page Regulation Z / TRID card for new loan officers. | [Repo](https://github.com/NickW3101/regulation-z-trid-reference-card) |
 | **[residential-hybrid-solar-case-study](https://github.com/NickW3101/residential-hybrid-solar-case-study)** | 17.6 kW solar and storage build. I documented the decisions, reasons, and verified specs so the next person can run it. | [Repo](https://github.com/NickW3101/residential-hybrid-solar-case-study) |
 
