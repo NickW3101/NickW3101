@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Nick Windham, MBA - Practical AI Adoption, Field Enablement and Revenue Operations">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Nick Windham, MBA - AI Adoption, Learning and Change, Field Enablement and Revenue Operations">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B192C"/>
@@ -18,10 +18,10 @@
   <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
   <rect x="0" y="0" width="8" height="300" rx="4" fill="url(#gold)"/>
 
-  <!-- Field-Proven Track Record Card -->
+  <!-- Track Record Card -->
   <g transform="translate(818, 62)" opacity="0.92">
     <rect x="0" y="0" width="352" height="176" rx="12" fill="#0F233C" stroke="#2B4C73" stroke-width="1.5"/>
-    <text x="22" y="34" fill="#F59E0B" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">FIELD-PROVEN TRACK RECORD</text>
+    <text x="22" y="34" fill="#F59E0B" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">1,000+ CLOSINGS · 17 YEARS</text>
 
     <line x1="22" y1="48" x2="330" y2="48" stroke="#234164" stroke-width="1"/>
 
@@ -37,9 +37,9 @@
   </g>
 
   <!-- Main Executive Identity -->
-  <text x="52" y="64" fill="#F59E0B" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">DALLAS-FORT WORTH, TX  ·  PRACTICAL AI ADOPTION &amp; FIELD ENABLEMENT</text>
+  <text x="52" y="64" fill="#F59E0B" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4">DALLAS-FORT WORTH, TX  ·  AI ADOPTION · LEARNING &amp; CHANGE · DIGITAL MINDSET</text>
   <text x="52" y="118" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="800">Nick Windham, MBA</text>
-  <text x="52" y="158" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="500">Practical AI &amp; Low-Code Automation  ·  Revenue Operations  ·  Field Enablement</text>
+  <text x="52" y="158" fill="#E2E8F0" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="500">AI Adoption &amp; Enablement  ·  Learning &amp; Change  ·  Revenue Operations</text>
 
   <text x="52" y="202" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15">Turning modern AI, data, and workflow tools into safe, repeatable habits that busy field</text>
   <text x="52" y="224" fill="#94A3B8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15">salespeople, loan officers, and division operators actually use every day.</text>
