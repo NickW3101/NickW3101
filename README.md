@@ -62,7 +62,7 @@ Start with the browser demos: they run in your browser, on synthetic data, with 
 
 My full work history is on [LinkedIn](https://www.linkedin.com/in/nickwindham).
 
-* **Darwin German Residential / 643 Capital / Colony, Consultant (Jan 2015 to Oct 2015), and Opendoor (Nov 2015 to Mar 2016).** The turnaround that started my consulting work. An underperforming institutional account turned around night and day within a couple of months: I built a cold-start Salesforce CRM and a RETS-connected Excel/VBA valuation pipeline that scored live MLS listings against institutional buy-box criteria, monthly institutional acquisitions doubled (2x), and the account became 643 Capital's top acquisitions operation. When 643 Capital was asked who should help launch Opendoor's DFW market entry, they recommended me. I was selected as one of two local launch consultants, running seller and industry outreach, and the engagement ended with an offer of a full-time salaried role with equity.
+* **Darwin German Residential / 643 Capital / Colony, Consultant (Jan 2015 to Oct 2015), and Opendoor (Nov 2015 to Mar 2016).** An underperforming institutional account: I built a cold-start Salesforce CRM and a RETS-connected Excel/VBA valuation pipeline, monthly institutional acquisitions doubled (2x), and the account became 643 Capital's top acquisitions operation. When 643 Capital was asked who should help launch Opendoor's DFW market entry, they recommended me. I was selected as one of two local launch consultants, running seller and industry outreach, and the engagement ended with an offer of a full-time salaried role with equity.
 * **D.R. Horton, Community Sales Manager:** 400+ of my 500+ career home sales came with Realtor partners, at 94% customer satisfaction. Trained and mentored 8 new sales hires. Built custom **Microsoft Dynamics** inventory reports, and separately wrote the Excel macro for the weekly **DHI Sales** hot sheets that six salespeople adopted (the [hot-sheet macro case](https://github.com/NickW3101/field-ai-enablement-kit/blob/main/hot-sheet-macro-case.md)).
 * **DHI Mortgage, Mortgage Loan Originator:** 94% customer satisfaction. 208 mortgages ($65M+) in 2023, up to 100 loans in process at once.
 * **Westfield Homes / Bridge Tower Properties, Division Sales Manager (Mar to Aug 2026):** Led the building of the DFW sales division from zero for the 31-home Meraki release in Forney ISD. The prospect pipeline reached 450+ within 2 months.
@@ -78,4 +78,4 @@ Coursework: AWS SimuLearn AI Practitioner.
 
 ---
 
-Every number on this page traces to one source of truth, and the synthetic material is labeled where it appears. That is the same discipline the hub repo enforces in code.
+Synthetic material is labeled where it appears.
