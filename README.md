@@ -53,7 +53,7 @@ Start with the browser demos: they run in your browser, on synthetic data, with 
 ## How I build
 
 - I write the rules, specs, and acceptance tests first, and direct Claude Code to implement them.
-- Every build is checked against one source of truth. The two code repos carry test suites (62 and 39 tests) with a parity gate between the Python package and the browser demo, so what the demo does is what the code does.
+- Every build is checked against one source of truth. The two code repos carry test suites (62 and 41 tests) with a parity gate between the Python package and the browser demo, so what the demo does is what the code does.
 - I review what ships and run the demos myself. What is synthetic is labeled synthetic, on the page where it appears.
 
 **Open to roles that get sales and field teams using new tools and habits: learning and change, sales enablement, AI adoption, digital mindset, training, revenue, marketing, and revenue operations.**
@@ -62,12 +62,11 @@ Start with the browser demos: they run in your browser, on synthetic data, with 
 
 My full work history is on [LinkedIn](https://www.linkedin.com/in/nickwindham).
 
-* **Darwin German Residential / 643 Capital / Colony, Consultant (Jan 2015 to Oct 2015), and Opendoor (Nov 2015 to Mar 2016).** The turnaround that started my consulting work. An underperforming institutional account turned around night and day within a couple of months: I built a cold-start Salesforce CRM and a RETS-connected Excel/VBA valuation pipeline that scored live MLS listings against institutional buy-box criteria, monthly institutional acquisitions doubled (2x), and the account became 643 Capital's top acquisitions operation. When 643 Capital was asked who should help launch Opendoor's DFW market entry, they recommended me. I was selected as one of two local launch consultants, leading seller and industry outreach, and the engagement ended in a full-time salaried role and an early equity offer.
+* **Darwin German Residential / 643 Capital / Colony, Consultant (Jan 2015 to Oct 2015), and Opendoor (Nov 2015 to Mar 2016).** The turnaround that started my consulting work. An underperforming institutional account turned around night and day within a couple of months: I built a cold-start Salesforce CRM and a RETS-connected Excel/VBA valuation pipeline that scored live MLS listings against institutional buy-box criteria, monthly institutional acquisitions doubled (2x), and the account became 643 Capital's top acquisitions operation. When 643 Capital was asked who should help launch Opendoor's DFW market entry, they recommended me. I was selected as one of two local launch consultants, running seller and industry outreach, and the engagement ended with an offer of a full-time salaried role with equity.
 * **D.R. Horton, Community Sales Manager:** 400+ of my 500+ career home sales came with Realtor partners, at 94% customer satisfaction. Trained and mentored 8 new sales hires. Built custom **Microsoft Dynamics** inventory reports, and separately wrote the Excel macro for the weekly **DHI Sales** hot sheets that six salespeople adopted (the [hot-sheet macro case](https://github.com/NickW3101/field-ai-enablement-kit/blob/main/hot-sheet-macro-case.md)).
 * **DHI Mortgage, Mortgage Loan Originator:** 94% customer satisfaction. 208 mortgages ($65M+) in 2023, up to 100 loans in process at once.
-* **Westfield Homes / Bridge Tower Properties, Division Sales Manager (Mar to Aug 2026):** Led the building of the DFW sales division from zero, as the division's sole sales lead, for the 31-home Meraki release in Forney ISD. The prospect pipeline reached 450+ within 2 months.
-* **Independent consulting (2026):** Built a working AI prototype for commercial prospecting at a top-producing new-home sales operation. It turns scattered market information into a ranked daily work list. It remained a prototype.
-* **A DFW new-home community:** Ranked 191 buyer's agents by closings on comparable homes and built tiered call lists, talk tracks, and texts.
+* **Westfield Homes / Bridge Tower Properties, Division Sales Manager (Mar to Aug 2026):** Led the building of the DFW sales division from zero for the 31-home Meraki release in Forney ISD. The prospect pipeline reached 450+ within 2 months.
+* **Independent consulting (2026):** Built an agent-run prospecting package for D.R. Horton's all-time number one salesperson: 191 buyer-agents ranked by closings on comparable homes, call sheets with status and notes sections, and drafted outreach, plus a writer and checker review-board pipeline that verifies tailored documents against locked facts.
 
 ## Tools and credentials
 
